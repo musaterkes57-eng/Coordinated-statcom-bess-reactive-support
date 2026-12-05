@@ -1,0 +1,45 @@
+network,load_factor,scenario,active_schedule,status,error,seconds,P_reference_scenario,generation_P_MW_sum,limit_issues,thermal_ratings_validated,independent_pf_status,max_opf_vs_pf_voltage_difference_pu,v_min_pu,v_max_pu,line_loss_MW,transformer_loss_MW,impedance_loss_MW,all_branch_loss_MW,impedance_ratings_postchecked_not_OPF_enforced,max_line_loading_percent,max_trafo_loading_percent,sgen_active_MW,slack_P_MW,objective_native_cost
+pglib_ieee30_v2307,1.0,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.15,S2,64.120796,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.0,S2,fixed_from_S2,SCREENED_FEASIBLE,,0.227,S2,64.120796,,True,OK,0.0,0.95,1.05,16.26328,0.0,0.0,16.26328,True,100.0,37.1577,19.0,216.542476,7335.010943
+pglib_ieee30_v2307,1.0,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.165,S2,64.120796,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.0,S4,fixed_from_S2,SCREENED_FEASIBLE,,0.216,S2,64.120796,,True,OK,0.0,0.95,1.049999,16.041612,0.0,0.0,16.041612,True,100.0,36.7636,19.0,216.320809,7330.927497
+pglib_ieee30_v2307,1.01,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.153,S2,66.666106,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.01,S2,fixed_from_S2,SCREENED_FEASIBLE,,0.247,S2,66.666106,,True,OK,0.0,0.95,1.05,16.520672,-0.0,-0.0,16.520672,True,100.0,37.5707,19.0,217.088563,7477.890703
+pglib_ieee30_v2307,1.01,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.159,S2,66.666106,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.01,S4,fixed_from_S2,SCREENED_FEASIBLE,,0.219,S2,66.666106,,True,OK,0.0,0.95,1.049999,16.30109,-0.0,0.0,16.30109,True,100.0,37.1686,19.0,216.868977,7473.845594
+pglib_ieee30_v2307,1.02,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.148,S2,69.217019,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.02,S2,fixed_from_S2,SCREENED_FEASIBLE,,0.283,S2,69.217019,,True,OK,1e-07,0.95,1.05,16.777298,0.0,-0.0,16.777298,True,100.0,37.9818,19.0,217.628269,7620.945316
+pglib_ieee30_v2307,1.02,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.171,S2,69.217019,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.02,S4,fixed_from_S2,SCREENED_FEASIBLE,,0.224,S2,69.217019,,True,OK,1e-07,0.95,1.049998,16.562855,0.0,-0.0,16.562855,True,100.0,37.5755,19.0,217.413823,7616.994899
+pglib_ieee30_v2307,1.03,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.182,S2,71.772354,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.03,S2,fixed_from_S2,SCREENED_FEASIBLE,,0.285,S2,71.772354,,True,OK,0.0,0.95,1.05,17.035739,0.0,0.0,17.035739,True,100.0,38.3972,19.0,218.165383,7764.182944
+pglib_ieee30_v2307,1.03,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.186,S2,71.772354,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.03,S4,fixed_from_S2,SCREENED_FEASIBLE,,0.309,S2,71.772354,,True,OK,3e-07,0.95,1.049993,16.839361,0.0,0.0,16.839361,True,99.9846,37.9762,19.0,217.96897,7760.56471
+pglib_ieee30_v2307,1.04,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.269,S2,74.322921,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.04,S2,fixed_from_S2,SCREENED_FEASIBLE,,0.225,S2,74.322921,,True,OK,0.0,0.95,1.05,17.322187,0.0,0.0,17.322187,True,100.0,38.7409,19.0,218.735263,7907.775322
+pglib_ieee30_v2307,1.04,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.21,S2,74.322921,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.04,S4,fixed_from_S2,SCREENED_FEASIBLE,,0.265,S2,74.322921,,True,OK,2e-07,0.95,1.049998,17.127363,0.0,0.0,17.127363,True,99.9659,38.3621,19.0,218.540419,7904.186014
+pglib_ieee30_v2307,1.05,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.154,S2,76.883418,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.05,S2,fixed_from_S2,SCREENED_FEASIBLE,,0.242,S2,76.883418,,True,OK,0.0,0.95,1.05,17.627641,0.0,0.0,17.627641,True,100.0,39.0788,19.0,219.314221,8052.053103
+pglib_ieee30_v2307,1.05,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.209,S2,76.883418,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.05,S4,fixed_from_S2,SCREENED_FEASIBLE,,0.288,S2,76.883418,,True,OK,4e-07,0.95,1.049995,17.420929,-0.0,0.0,17.420929,True,99.9439,38.7495,19.0,219.107477,8048.244558
+pglib_ieee30_v2307,1.06,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.162,S2,79.468507,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.06,S2,fixed_from_S2,SCREENED_FEASIBLE,,0.269,S2,79.468507,,True,OK,1e-07,0.95,1.05,17.996364,0.0,-0.0,17.996364,True,100.0,39.3667,19.0,219.931846,8198.326466
+pglib_ieee30_v2307,1.06,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.182,S2,79.468507,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.06,S4,fixed_from_S2,SCREENED_FEASIBLE,,0.36,S2,79.468507,,True,OK,2e-07,0.95,1.049993,17.726518,0.0,-0.0,17.726518,True,99.9073,39.1361,19.0,219.661965,8193.354851
+pglib_ieee30_v2307,1.07,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.137,S2,84.999058,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.07,S2,fixed_from_S2,SCREENED_FEASIBLE,,0.222,S2,84.999058,,True,OK,0.0,0.95,1.05,18.417791,0.0,-0.0,18.417791,True,98.2046,39.5829,19.0,217.656734,8445.012025
+pglib_ieee30_v2307,1.07,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.149,S2,84.999058,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.07,S4,fixed_from_S2,SCREENED_FEASIBLE,,0.251,S2,84.999058,,True,OK,1e-07,0.95,1.05,17.911252,-0.0,0.0,17.911252,True,98.0123,39.3273,19.0,217.150184,8435.680615
+pglib_ieee30_v2307,1.08,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.155,S4,88.093739,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.08,S2,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.202,S4,88.093739,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.08,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.167,S4,88.093739,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.08,S4,fixed_from_S2,SCREENED_FEASIBLE,,0.23,S4,88.093739,,True,OK,0.0,0.95,1.05,18.494423,-0.0,0.0,18.494423,True,97.749,39.4868,19.0,217.472684,8603.108994
+pglib_ieee30_v2307,1.09,S1,,NO_FEASIBLE_REFERENCE_FOUND,,,,,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.09,S2,,NO_FEASIBLE_REFERENCE_FOUND,,,,,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.09,S3,,NO_FEASIBLE_REFERENCE_FOUND,,,,,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.09,S4,,NO_FEASIBLE_REFERENCE_FOUND,,,,,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.1,S1,,NO_FEASIBLE_REFERENCE_FOUND,,,,,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.1,S2,,NO_FEASIBLE_REFERENCE_FOUND,,,,,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.1,S3,,NO_FEASIBLE_REFERENCE_FOUND,,,,,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.1,S4,,NO_FEASIBLE_REFERENCE_FOUND,,,,,,,,,,,,,,,,,,,,

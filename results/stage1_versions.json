@@ -1,0 +1,8 @@
+{
+  "pandapower": "3.5.5",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "scipy": "1.17.0",
+  "network_selection": "Three distinct 30-bus variants audited; never combine numerical results",
+  "scope": "AC load-flow screening, no OPF or claim of feasible optimization"
+}

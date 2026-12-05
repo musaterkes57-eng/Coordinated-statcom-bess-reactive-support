@@ -1,0 +1,73 @@
+network,load_factor,scenario,active_schedule,status,error,seconds,limit_issues,thermal_ratings_validated,independent_pf_status,max_opf_vs_pf_voltage_difference_pu,v_min_pu,v_max_pu,line_loss_MW,transformer_loss_MW,impedance_loss_MW,all_branch_loss_MW,impedance_ratings_postchecked_not_OPF_enforced,max_line_loading_percent,max_trafo_loading_percent,sgen_active_MW,slack_P_MW,objective_native_cost,reference_error
+case30,1.0,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.172,,,,,,,,,,,,,,,,,
+case30,1.0,S2,fixed_from_S2,SCREENED_FEASIBLE,,0.189,,True,OK,2e-07,0.978227,1.037438,2.284676,0.0,0.0,2.284676,False,89.0106,,19.0,40.655764,502.864769,
+case30,1.0,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.164,,,,,,,,,,,,,,,,,
+case30,1.0,S4,fixed_from_S2,SCREENED_FEASIBLE,,0.192,,True,OK,1.9e-06,0.978099,1.037129,2.259981,0.0,0.0,2.259981,False,89.0823,,19.0,40.630883,502.774558,
+case30,1.1,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.169,,,,,,,,,,,,,,,,,
+case30,1.1,S2,fixed_from_S2,SCREENED_FEASIBLE,,0.304,,True,OK,2e-07,0.97672,1.046857,2.742102,0.0,0.0,2.742102,False,97.5117,,19.0,43.658148,575.480084,
+case30,1.1,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.191,,,,,,,,,,,,,,,,,
+case30,1.1,S4,fixed_from_S2,SCREENED_FEASIBLE,,0.222,,True,OK,1e-06,0.976592,1.0466,2.712432,0.0,0.0,2.712432,False,97.5906,,19.0,43.628409,575.36869,
+case30,1.2,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.193,,,,,,,,,,,,,,,,,
+case30,1.2,S2,fixed_from_S2,SCREENED_FEASIBLE,,0.208,,True,OK,0.0,0.97242,1.049972,3.315767,0.0,0.0,3.315767,False,99.9992,,19.0,46.969819,650.855002,
+case30,1.2,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.178,,,,,,,,,,,,,,,,,
+case30,1.2,S4,fixed_from_S2,SCREENED_FEASIBLE,,0.212,,True,OK,2e-07,0.972295,1.049968,3.281872,0.0,0.0,3.281872,False,99.9991,,19.0,46.935911,650.723502,
+case30,1.25,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.21,,,,,,,,,,,,,,,,,
+case30,1.25,S2,fixed_from_S2,SCREENED_FEASIBLE,,0.28,,True,OK,1e-07,0.976216,1.049999,3.819686,0.0,0.0,3.819686,False,100.0,,19.0,47.349899,690.483556,
+case30,1.25,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.195,,,,,,,,,,,,,,,,,
+case30,1.25,S4,fixed_from_S2,SCREENED_FEASIBLE,,0.244,,True,OK,1e-07,0.976336,1.049999,3.790448,0.0,0.0,3.790448,False,100.0,,19.0,47.320659,690.369712,
+case30,1.3,S1,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+case30,1.3,S2,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+case30,1.3,S3,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+case30,1.3,S4,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+case30,1.4,S1,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+case30,1.4,S2,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+case30,1.4,S3,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+case30,1.4,S4,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+case_ieee30,1.0,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.148,,,,,,,,,,,,,,,,,
+case_ieee30,1.0,S2,fixed_from_S2,THERMAL_RATINGS_UNVERIFIED,,0.289,,False,OK,1e-07,0.986151,1.05,11.831267,0.0,0.0,11.831267,False,0.0006,42.1551,19.0,209.31149,8157.838737,
+case_ieee30,1.0,S3,fixed_from_S2,THERMAL_RATINGS_UNVERIFIED,,0.314,,False,OK,0.0,0.980581,1.05,12.104738,0.0,0.0,12.104738,False,0.0006,42.7944,19.0,209.584999,8167.712173,
+case_ieee30,1.0,S4,fixed_from_S2,THERMAL_RATINGS_UNVERIFIED,,0.367,,False,OK,0.0,0.997215,1.05,11.709303,0.0,0.0,11.709303,False,0.0006,41.5415,19.0,209.189562,8153.439129,
+case_ieee30,1.1,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.195,,,,,,,,,,,,,,,,,
+case_ieee30,1.1,S2,fixed_from_S2,THERMAL_RATINGS_UNVERIFIED,,0.295,,False,OK,3e-07,0.975428,1.05,12.166967,-0.0,0.0,12.166967,False,0.0006,44.9286,19.0,211.494828,9304.663324,
+case_ieee30,1.1,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.181,,,,,,,,,,,,,,,,,
+case_ieee30,1.1,S4,fixed_from_S2,THERMAL_RATINGS_UNVERIFIED,,0.325,,False,OK,4e-07,0.990438,1.05,11.984355,-0.0,0.0,11.984355,False,0.0006,44.2718,19.0,211.312202,9298.043258,
+case_ieee30,1.2,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.218,,,,,,,,,,,,,,,,,
+case_ieee30,1.2,S2,fixed_from_S2,THERMAL_RATINGS_UNVERIFIED,,0.286,,False,OK,0.0,0.966111,1.05,12.524587,0.0,0.0,12.524587,False,0.0006,45.7417,19.0,212.501563,10461.032149,
+case_ieee30,1.2,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.198,,,,,,,,,,,,,,,,,
+case_ieee30,1.2,S4,fixed_from_S2,THERMAL_RATINGS_UNVERIFIED,,0.292,,False,OK,0.0,0.980574,1.05,12.244061,-0.0,0.0,12.244061,False,0.0006,45.3959,19.0,212.221022,10450.842086,
+case_ieee30,1.25,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.155,,,,,,,,,,,,,,,,,
+case_ieee30,1.25,S2,fixed_from_S2,THERMAL_RATINGS_UNVERIFIED,,0.342,,False,OK,0.0,0.961979,1.05,12.593924,-0.0,0.0,12.593924,False,0.0006,45.6207,19.0,211.462282,11043.709933,
+case_ieee30,1.25,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.159,,,,,,,,,,,,,,,,,
+case_ieee30,1.25,S4,fixed_from_S2,THERMAL_RATINGS_UNVERIFIED,,0.289,,False,OK,0.0,0.975161,1.05,12.233849,0.0,0.0,12.233849,False,0.0006,45.4033,19.0,211.102206,11030.660795,
+case_ieee30,1.3,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.147,,,,,,,,,,,,,,,,,
+case_ieee30,1.3,S2,fixed_from_S2,THERMAL_RATINGS_UNVERIFIED,,0.313,,False,OK,0.0,0.958887,1.05,11.581536,0.0,0.0,11.581536,False,0.0005,42.5402,19.0,199.775901,11640.959958,
+case_ieee30,1.3,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.166,,,,,,,,,,,,,,,,,
+case_ieee30,1.3,S4,fixed_from_S2,THERMAL_RATINGS_UNVERIFIED,,0.305,,False,OK,0.0,0.970713,1.05,11.167701,-0.0,0.0,11.167701,False,0.0005,42.4749,19.0,199.362066,11626.335174,
+case_ieee30,1.4,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.28,,,,,,,,,,,,,,,,,
+case_ieee30,1.4,S2,fixed_from_S2,THERMAL_RATINGS_UNVERIFIED,,0.278,,False,OK,0.0,0.95381,1.05,8.377202,-0.0,0.0,8.377202,False,0.0004,38.0562,19.0,156.950581,12998.219069,
+case_ieee30,1.4,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.205,,,,,,,,,,,,,,,,,
+case_ieee30,1.4,S4,fixed_from_S2,THERMAL_RATINGS_UNVERIFIED,,0.295,,False,OK,1e-07,0.964071,1.05,7.93847,0.0,0.0,7.93847,False,0.0004,37.8257,19.0,156.511836,12984.158607,
+pglib_ieee30_v2307,1.0,S1,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.15,,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.0,S2,fixed_from_S2,SCREENED_FEASIBLE,,0.335,,True,OK,0.0,0.95,1.05,16.26328,0.0,0.0,16.26328,True,100.0,37.1577,19.0,216.542476,7335.010943,
+pglib_ieee30_v2307,1.0,S3,fixed_from_S2,SOLVER_NO_SOLUTION,OPFNotConverged: Optimal Power Flow did not converge!,0.162,,,,,,,,,,,,,,,,,
+pglib_ieee30_v2307,1.0,S4,fixed_from_S2,SCREENED_FEASIBLE,,0.227,,True,OK,0.0,0.95,1.049999,16.041612,0.0,0.0,16.041612,True,100.0,36.7636,19.0,216.320809,7330.927497,
+pglib_ieee30_v2307,1.1,S1,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.1,S2,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.1,S3,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.1,S4,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.2,S1,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.2,S2,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.2,S3,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.2,S4,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.25,S1,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.25,S2,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.25,S3,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.25,S4,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.3,S1,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.3,S2,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.3,S3,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.3,S4,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.4,S1,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.4,S2,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.4,S3,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
+pglib_ieee30_v2307,1.4,S4,,NO_VALID_S2_REFERENCE,,,,,,,,,,,,,,,,,,,OPFNotConverged: Optimal Power Flow did not converge!
