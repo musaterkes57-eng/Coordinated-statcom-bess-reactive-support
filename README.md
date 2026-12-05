@@ -1,4 +1,4 @@
-# HVDC Sensitivity-Aware Protection — Research Code and Results
+# Coordinated-statcom-bess-reactive-support — Research Code and Results
 
 This repository contains computational research materials: analysis scripts, benchmark input, tabular outputs, and generated figures. Manuscript text and manuscript-editing/build scripts are intentionally excluded.
 
